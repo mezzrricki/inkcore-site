@@ -11,8 +11,8 @@ extension, which is what the store listings use: `https://inkcore.app/privacy`, 
 | File | What it is |
 |---|---|
 | `index.html` | Home page |
-| `privacy.html` | Plain-English privacy policy (Google Play, Microsoft Store and the Snap listing link to it) |
-| `terms.html` | Terms of use (AI draft, Massachusetts law; lawyer review pending, see the comment at the top) |
+| `privacy.html` | Plain-English privacy policy (Google Play, the App Store, Microsoft Store and the Snap listing link to it) |
+| `terms.html` | Terms of use, including the points Apple requires for App Store apps (AI draft, Massachusetts law; lawyer review pending, see the comment at the top) |
 | `support.html` | How to get help and how to report a bug |
 | `style.css` | The only stylesheet (system fonts, light and dark through `prefers-color-scheme`) |
 | `assets/images/` | Icons and images |

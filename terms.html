@@ -19,6 +19,14 @@ Check before publishing:
 - 2026-11-26, branch site/inkcore-encryption: the Wi-Fi sync sentence now says sync is encrypted (privacy-site-changes.md
   Part E item 35). Publish only with build 9 and set the effective date to that publication date.
 - Served at https://inkcore.app/terms.html and, by GitHub Pages, at https://inkcore.app/terms (the address the store listings use).
+- 2026-12-25: added Apple's App Store (iPhone, iPad, Mac, TestFlight). The "Apple's App Store" section restates Apple's
+  "Instructions for Minimum Terms of Developer's End-User License Agreement"
+  (https://www.apple.com/legal/internet-services/itunes/dev/minterms/, read 2026-12-25) and points to Apple's Standard EULA.
+  Keep Apple's Standard EULA selected in App Store Connect (the default). If this page is ever entered there as a custom
+  EULA instead, Apple's minimum terms also require the developer's postal address, which this page does not have.
+  Facts from the app repo: iOS has the 8-score free tier and the $9.99 inkcore_full unlock through StoreKit; macOS is
+  free with no limit (lib/billing/entitlement.dart); unlocks do not carry across stores. Family Sharing is not mentioned
+  because whether it is on is an App Store Connect setting not visible in the repo.
 -->
 <html lang="en">
 <head>
@@ -26,7 +34,7 @@ Check before publishing:
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="light dark">
   <title>InkCore terms of use</title>
-  <meta name="description" content="The terms for using the InkCore Android app, including the free version and InkCore full.">
+  <meta name="description" content="The terms for using the InkCore app on Android, iPhone, iPad, Mac, Windows and Linux, including the free version and InkCore full.">
   <link rel="canonical" href="https://inkcore.app/terms.html">
   <link rel="stylesheet" href="style.css">
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
@@ -53,10 +61,10 @@ Check before publishing:
 
   <main id="main" class="wrap">
     <h1>InkCore terms of use</h1>
-    <p class="meta">Effective date: 2026-11-29</p>
+    <p class="meta">Effective date: 2026-12-25</p>
 
     <p class="lede">These terms are the agreement between you and the developer of InkCore. They are written to be read. If anything here is unclear, email us.</p>
-    <p>They apply to InkCore for Android (Google Play), Windows (Microsoft Store) and Linux (Snap Store). The store you got InkCore from also has its own terms for downloading and installing apps.</p>
+    <p>They apply to InkCore for Android (Google Play), iPhone, iPad and Mac (Apple&rsquo;s App Store, including test versions through TestFlight), Windows (Microsoft Store) and Linux (Snap Store). The store you got InkCore from also has its own terms for downloading, installing and buying apps. If you got InkCore from Apple&rsquo;s App Store, the section <a href="#apple">&ldquo;Apple&rsquo;s App Store&rdquo;</a> also applies to you.</p>
 
     <h2 id="who">Who we are</h2>
     <p>InkCore is made by Daniel Mezynski (&ldquo;we&rdquo;, &ldquo;us&rdquo;). Contact: <a href="mailto:dan@mezyn.ski">dan@mezyn.ski</a>.</p>
@@ -68,13 +76,13 @@ Check before publishing:
     <p>You may not copy, resell or redistribute the app, remove its notices, or reverse engineer it, except where the law allows you to do so anyway.</p>
 
     <h2 id="full">Free version and InkCore full</h2>
-    <p>On Windows and Linux, InkCore is free with no limit on saved scores and nothing to buy; the rest of this section is about the Android app.</p>
+    <p>On Mac, Windows and Linux, InkCore is free with no limit on saved scores and nothing to buy; the rest of this section is about the Android, iPhone and iPad apps.</p>
     <p>InkCore is free to download. The free version lets you keep up to <strong>8 saved scores</strong> in your library (parts you make from a score count as scores). Everything else in the free version is open: pen entry, playback, parts, transposition, export, printing, imports and Stage mode. Scores you already have are never locked, hidden or deleted because of the limit, and you can always save changes to them.</p>
-    <p><strong>InkCore full</strong> is a one-time in-app purchase, $9.99 in the US (Google Play shows the price for your country). It removes the 8-score limit. It is not a subscription.</p>
+    <p><strong>InkCore full</strong> is a one-time in-app purchase, $9.99 in the US (Google Play and the App Store show the price for your country). It removes the 8-score limit. It is not a subscription.</p>
     <ul>
-      <li>It is a licence to use InkCore full on the Google account you bought it with. You can restore it on other Android devices signed in to that account.</li>
+      <li>It is a licence to use InkCore full on the account you bought it with: your Google account on Android, or your Apple Account on iPhone and iPad. You can restore it on your other devices of the same kind signed in to that account. A purchase on Google Play does not unlock InkCore on iPhone or iPad, and a purchase in the App Store does not unlock it on Android.</li>
       <li>Updates to InkCore are included at no extra cost for as long as we publish the app. We do not promise that the app, or any feature, will be available or supported for any particular length of time.</li>
-      <li>Payment, receipts and refunds are handled by Google Play under Google Play&rsquo;s terms and refund policies. If Google refunds or cancels your purchase, the unlock is removed; your existing scores stay.</li>
+      <li>Payment, receipts and refunds are handled by the store you bought from: by Google Play under Google Play&rsquo;s terms and refund policies, or by Apple under the App Store&rsquo;s terms (you can ask Apple for a refund at <a href="https://reportaproblem.apple.com/">reportaproblem.apple.com</a>). We cannot give refunds ourselves, because we never receive your payment. If the store refunds or cancels your purchase, the unlock is removed; your existing scores stay.</li>
     </ul>
 
     <h2 id="content">Your content is yours</h2>
@@ -100,6 +108,21 @@ Check before publishing:
       <li>Sync copies changes, including deletions, between your devices. Keep your own backups of anything that matters to you (for example with the app&rsquo;s library backup or by exporting your scores).</li>
     </ul>
 
+    <h2 id="apple">Apple&rsquo;s App Store</h2>
+    <p>If you got InkCore from Apple&rsquo;s App Store or through TestFlight, these points also apply:</p>
+    <ul>
+      <li>Your licence to use InkCore is also governed by Apple&rsquo;s <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a> (the &ldquo;Standard EULA&rdquo;). Where these terms and the Standard EULA differ, the Standard EULA applies to the App Store version. You may use InkCore on Apple-branded devices that you own or control, as the App Store&rsquo;s Usage Rules allow.</li>
+      <li>These terms are between you and us, not Apple. We, not Apple, are solely responsible for InkCore and its content.</li>
+      <li>Apple has no obligation to provide any maintenance or support for InkCore. For help, see our <a href="support.html">support page</a> or email us.</li>
+      <li>If InkCore does not meet a warranty that applies to it, you may tell Apple, and Apple will refund the purchase price you paid for it (if any). To the extent the law allows, Apple has no other warranty obligation for InkCore, and any other claims, losses, liabilities, damages, costs or expenses caused by a failure to meet a warranty are our responsibility, not Apple&rsquo;s, as these terms describe.</li>
+      <li>We, not Apple, are responsible for handling any claims by you or anyone else relating to InkCore or your use of it, including product liability claims, claims that InkCore does not meet a legal or regulatory requirement, and claims under consumer protection, privacy or similar laws.</li>
+      <li>If anyone claims that InkCore or your use of it infringes their intellectual property rights, we, not Apple, are solely responsible for investigating, defending, settling and resolving that claim.</li>
+      <li>You confirm that you are not located in a country that is subject to a U.S. Government embargo or that the U.S. Government has designated as a &ldquo;terrorist supporting&rdquo; country, and that you are not on any U.S. Government list of prohibited or restricted parties.</li>
+      <li>When you use InkCore you must also follow the terms of any other service you use with it, such as Google Drive or Dropbox for cloud sync.</li>
+      <li>Apple and Apple&rsquo;s subsidiaries are third-party beneficiaries of these terms. Once you accept these terms, Apple has the right (and is deemed to have accepted the right) to enforce them against you as a third-party beneficiary.</li>
+      <li>Questions, complaints and claims about InkCore go to us, not Apple: see <a href="#contact">Contact</a>.</li>
+    </ul>
+
     <h2 id="warranty">No warranty</h2>
     <p>We work hard to make InkCore reliable, but we provide it &ldquo;as is&rdquo; and &ldquo;as available&rdquo;, without warranties of any kind, to the extent the law allows. We do not promise that it will be free of errors, that handwriting recognition, playback or transposition will always be correct, or that it will work on every device. Check anything important, such as a part for a performance, before you rely on it.</p>
 
@@ -110,7 +133,7 @@ Check before publishing:
     <p>Nothing in these terms takes away rights you have as a consumer that cannot be changed by contract under the law where you live. If a part of these terms cannot be enforced, the rest still applies.</p>
 
     <h2 id="ending">Ending</h2>
-    <p>You can stop using InkCore at any time by uninstalling it. Uninstalling removes the app&rsquo;s data from your device, but not files you exported, copies in your Google Drive or Dropbox, Android backups in your Google account, or copies your own backup software made. On Linux, the snap system keeps a snapshot of the app&rsquo;s data for 31 days unless you remove InkCore with <code>snap remove --purge inkcore</code>. We may stop offering InkCore or any feature. If you break these terms, your licence to use the app ends.</p>
+    <p>You can stop using InkCore at any time by uninstalling it. Uninstalling removes the app&rsquo;s data from your device, but not files you exported, copies in your Google Drive or Dropbox, Android backups in your Google account, iPhone and iPad backups in iCloud or on a computer, or copies your own backup software made. On a Mac, moving InkCore to the Trash leaves its data in <code>~/Library/Containers/app.inkcore.notation</code> until you delete that folder. On Linux, the snap system keeps a snapshot of the app&rsquo;s data for 31 days unless you remove InkCore with <code>snap remove --purge inkcore</code>. We may stop offering InkCore or any feature. If you break these terms, your licence to use the app ends.</p>
 
     <h2 id="changes">Changes to these terms</h2>
     <p>We may update these terms. We will post the new version on this page with a new effective date. If a change is significant, we will also say so in the app&rsquo;s release notes. If you keep using InkCore after a change, the new terms apply.</p>
